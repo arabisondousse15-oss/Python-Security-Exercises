@@ -1,2 +1,0 @@
-This is a test document for Exercise 05.
-File integrity verification using SHA-256.
